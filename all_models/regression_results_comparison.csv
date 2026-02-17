@@ -1,0 +1,3 @@
+target,best_log_model,log_test_r2,log_test_mape,best_no_log_model,no_log_test_r2,no_log_test_mape
+WorldwideBoxOffice,GradientBoosting,0.8134090484542902,83.74002856443568,RandomForest,0.592162231424416,212.98066667258615
+WorldwideBoxOffice_adjusted_2024,GradientBoosting,0.8069587168614111,84.85529442088864,RandomForest,0.5723998360231801,219.09697943723333
